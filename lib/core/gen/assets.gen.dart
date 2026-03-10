@@ -45,12 +45,69 @@ class $AssetsIconsGen {
 class $AssetsImagesGen {
   const $AssetsImagesGen();
 
+  /// File path: assets/images/hadith_background.png
+  AssetGenImage get hadithBackground =>
+      const AssetGenImage('assets/images/hadith_background.png');
+
+  /// File path: assets/images/img_bottom_decoration.png
+  AssetGenImage get imgBottomDecoration =>
+      const AssetGenImage('assets/images/img_bottom_decoration.png');
+
+  /// File path: assets/images/img_header.png
+  AssetGenImage get imgHeader =>
+      const AssetGenImage('assets/images/img_header.png');
+
+  /// File path: assets/images/img_left_corner.png
+  AssetGenImage get imgLeftCorner =>
+      const AssetGenImage('assets/images/img_left_corner.png');
+
+  /// File path: assets/images/img_most_recent.png
+  AssetGenImage get imgMostRecent =>
+      const AssetGenImage('assets/images/img_most_recent.png');
+
+  /// File path: assets/images/img_right_corner.png
+  AssetGenImage get imgRightCorner =>
+      const AssetGenImage('assets/images/img_right_corner.png');
+
+  /// File path: assets/images/img_sur_number_frame.png
+  AssetGenImage get imgSurNumberFrame =>
+      const AssetGenImage('assets/images/img_sur_number_frame.png');
+
   /// File path: assets/images/islami_logo.png
   AssetGenImage get islamiLogo =>
       const AssetGenImage('assets/images/islami_logo.png');
 
+  /// File path: assets/images/quran_background.png
+  AssetGenImage get quranBackground =>
+      const AssetGenImage('assets/images/quran_background.png');
+
+  /// File path: assets/images/radio_background.png
+  AssetGenImage get radioBackground =>
+      const AssetGenImage('assets/images/radio_background.png');
+
+  /// File path: assets/images/tasbih_background.png
+  AssetGenImage get tasbihBackground =>
+      const AssetGenImage('assets/images/tasbih_background.png');
+
+  /// File path: assets/images/time_background.png
+  AssetGenImage get timeBackground =>
+      const AssetGenImage('assets/images/time_background.png');
+
   /// List of all assets
-  List<AssetGenImage> get values => [islamiLogo];
+  List<AssetGenImage> get values => [
+    hadithBackground,
+    imgBottomDecoration,
+    imgHeader,
+    imgLeftCorner,
+    imgMostRecent,
+    imgRightCorner,
+    imgSurNumberFrame,
+    islamiLogo,
+    quranBackground,
+    radioBackground,
+    tasbihBackground,
+    timeBackground,
+  ];
 }
 
 class Assets {
